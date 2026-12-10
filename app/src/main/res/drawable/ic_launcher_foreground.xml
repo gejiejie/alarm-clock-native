@@ -1,0 +1,19 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- 表盘圆环 -->
+    <path
+        android:fillColor="#00D4AA"
+        android:fillType="evenOdd"
+        android:pathData="M54,26 C69.46,26 82,38.54 82,54 C82,69.46 69.46,82 54,82 C38.54,82 26,69.46 26,54 C26,38.54 38.54,26 54,26 Z M54,35 C43.51,35 35,43.51 35,54 C35,64.49 43.51,73 54,73 C64.49,73 73,64.49 73,54 C73,43.51 64.49,35 54,35 Z" />
+
+    <!-- 时针与分针 -->
+    <path
+        android:strokeColor="#00D4AA"
+        android:strokeWidth="4.5"
+        android:strokeLineCap="round"
+        android:pathData="M54,54 L54,41 M54,54 L64,54" />
+</vector>

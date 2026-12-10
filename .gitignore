@@ -1,0 +1,36 @@
+# Android / Gradle 构建产物
+.gradle/
+build/
+/app/build/
+/captures/
+.externalNativeBuild/
+.cxx/
+*.dex
+*.class
+
+# 本地环境配置（含本机 SDK 路径）
+local.properties
+/local.properties
+
+# IDE
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# 签名与密钥（绝不提交）
+*.jks
+*.keystore
+*.pepk
+*.p12
+
+# 构建产物（APK/AAB 建议作为 Release 附件发布）
+*.apk
+*.aab
+
+# 系统文件
+.DS_Store
+Thumbs.db
+
+# WorkBuddy 本地工作记录
+.workbuddy/

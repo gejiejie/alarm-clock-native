@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">精准闹钟</string>
+
+    <string name="tab_alarm">闹钟</string>
+    <string name="tab_timer">倒计时</string>
+    <string name="tab_settings">设置</string>
+
+    <string name="channel_alarm_name">闹钟响铃</string>
+    <string name="channel_alarm_desc">闹钟到点时的高优先级提醒</string>
+
+    <string name="action_snooze">延时</string>
+    <string name="action_dismiss">关闭</string>
+</resources>
