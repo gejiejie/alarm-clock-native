@@ -3,6 +3,10 @@
 秒级精度的 Android 原生闹钟应用（Kotlin + Jetpack Compose）。
 
 当前版本：**v1.14（release 版，可安装）**
+
+> **直接下载**：[AlarmClock-v1.14.apk](https://github.com/gejiejie/alarm-clock-native/releases/download/v1.14/AlarmClock-v1.14.apk) · 1.2 MB · 安卓 8.0（API 26）以上
+> 全部版本见 [Releases](https://github.com/gejiejie/alarm-clock-native/releases)
+
 构建状态：`BUILD SUCCESSFUL`，APK **1.2 MB**（R8 压缩 + 资源裁剪，debug 包约 16 MB）
 
 ---
@@ -160,3 +164,14 @@ SettingsPreferences 挂起函数误用、MainActivity 的 lazy navController、R
 - [ ] 悬浮小窗在横屏应用、全屏视频上的显示位置
 
 如有问题，欢迎提 Issue。
+
+---
+
+## 七、版权与使用范围
+
+本仓库**未附开源许可证**，版权归作者所有：
+
+- **APK**：可以自由下载、安装、在自己设备上使用，也可以把安装包转给朋友。
+- **源码**：仅供浏览、学习、参考。未经作者许可，不得重新分发源码，也不得把本项目改头换面发布。
+
+如果你希望别人能自由修改、再发布这个项目，需要在仓库里补一份 [MIT](https://choosealicense.com/licenses/mit/) 或 [Apache-2.0](https://choosealicense.com/licenses/apache-2.0/) 许可证。
